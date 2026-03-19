@@ -31,6 +31,7 @@ int main() {
 
     // Free allocated memory
     free(arr);
+    printf("\nMemory released Successfully");
 
     return 0;
 }
